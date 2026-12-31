@@ -38,7 +38,6 @@ I'm a **Computer Science and Business Systems (CSBS) student at NMIT** exploring
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
 &nbsp; <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
 &nbsp; <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI"/>
-&nbsp; <img src="https://img.shields.io/badge/jev-6D28D9?style=flat-square" alt="jev"/>
 &nbsp; <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
 
 **DEVELOPMENT & TOOLS**<br/>
