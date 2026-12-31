@@ -52,7 +52,7 @@ I'm a **Computer Science and Business Systems (CSBS) student at NMIT** exploring
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 ResearchPilot
+### 🔎 Research Pilot
 Eval-driven multi-agent research assistant. Every claim is cited to a source chunk, and unanswerable questions are refused.
 
 **Focus:** LangChain · LangGraph · LangSmith · Hybrid RAG · Agent Evals
@@ -75,7 +75,7 @@ A small fine-tuned LLM that turns free-text consumer complaints into structured 
 <td width="50%" valign="top">
 
 ### 🎬 YouTube Shorts Automation
-Turns a topic into YouTube Shorts with no human step: Claude picks the best live-stream moments, clips are cut to 9:16 with captions, reviewed by Claude, then uploaded on a daily schedule.
+Turns a topic into YouTube Shorts with an automated workflow: Claude picks the best live-stream moments, clips are cut to 9:16 with captions, reviewed by Claude, then uploaded on a daily schedule.
 
 **Focus:** Agentic Automation · Claude · ffmpeg · Scheduling
 
