@@ -38,14 +38,36 @@ Turns receipts and invoices into a searchable record of purchases, warranties an
 
 - **Built with:** FastAPI, PostgreSQL, Tesseract OCR, Flutter, Docker
 
-## More work
+## More projects
+
+**Machine learning**
+
+| Project | What it does |
+|---|---|
+| [Shelfcast](https://github.com/bhzcode1/shelfcast) | Forecasts daily sales for 1,115 stores with XGBoost (13.0% MAPE in time-series cross-validation) |
+| [SwipeGuard](https://github.com/bhzcode1/swipeguard) | Detects credit card fraud with a Random Forest, trained on simulated transactions |
+| [Premiwise](https://github.com/bhzcode1/premiwise) | Predicts insurance premium categories through a FastAPI service |
+
+**Automation**
 
 | Project | What it does |
 |---|---|
 | [Shortsmith](https://github.com/bhzcode1/shortsmith) | Finds highlights in live streams and cuts them into captioned YouTube Shorts |
-| [Shelfcast](https://github.com/bhzcode1/shelfcast) | Forecasts daily sales for 1,115 stores with XGBoost (13.0% MAPE in time-series cross-validation) |
-| [FireSight](https://github.com/bhzcode1/firesight) | Forest fire early warning prototype using NASA satellite data, built for a hackathon |
-| [LeetCode solutions](https://github.com/bhzcode1/leetcode-solutions) | Data structures and algorithms practice, mostly in C++ |
+
+**Hackathon prototypes**
+
+| Project | What it does |
+|---|---|
+| [FireSight](https://github.com/bhzcode1/firesight) | Forest fire early warning with NASA satellite hotspots |
+| [DayFlow](https://github.com/bhzcode1/dayflow) | HR system for attendance, leave and payroll |
+| [VyapaarFlow](https://github.com/bhzcode1/VyapaarFlow) | Inventory and stock-sharing dashboard for small shops |
+| [SafeCity](https://github.com/bhzcode1/safecity) | Crime reporting interface |
+
+**Practice**
+
+| Project | What it does |
+|---|---|
+| [LeetCode solutions](https://github.com/bhzcode1/leetcode-solutions) | Data structures and algorithms in C++, grouped by topic |
 
 ## Tools I use
 
