@@ -66,7 +66,7 @@ A small fine-tuned LLM that turns free-text consumer complaints into structured 
 
 **Focus:** LLM Fine-tuning · Distillation · Drift Monitoring
 
-<a href="https://github.com/bhzcode1/customer-s-complaint">↗ View repository</a>
+<a href="https://github.com/bhzcode1/resolvly">↗ View repository</a>
 
 </td>
 </tr>
@@ -78,7 +78,7 @@ Turns a topic into YouTube Shorts with an automated workflow: Claude picks the b
 
 **Focus:** Agentic Automation · Claude · ffmpeg · Scheduling
 
-<a href="https://github.com/bhzcode1/youtube_automate">↗ View repository</a>
+<a href="https://github.com/bhzcode1/shortsmith">↗ View repository</a>
 
 </td>
 <td width="50%" valign="top">
@@ -88,7 +88,7 @@ Forecasts future retail sales to analyze trends and support data-driven inventor
 
 **Focus:** XGBoost · Time-Series Cross-Validation · Forecasting
 
-<a href="https://github.com/bhzcode1/retail-sales-forecasting">↗ View repository</a>
+<a href="https://github.com/bhzcode1/shelfcast">↗ View repository</a>
 
 </td>
 </tr>
