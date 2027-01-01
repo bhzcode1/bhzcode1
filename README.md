@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Bhavesh Seervi. I turn messy real-world input into software people can use."/>
+<img src="assets/hero.svg" width="100%" alt="Bhavesh Seervi. I turn messy real-world input into software people can use. A code editor types a Python function that only answers when its quotes match the sources, then runs it."/>
 
 I'm a Computer Science and Business Systems student at **NMIT**, working towards becoming a **Forward Deployed Engineer**. I build AI projects end to end, from the model to the screen someone uses, and I publish how well they really perform.
 
