@@ -1,77 +1,136 @@
+<div align="center">
+
 <img src="assets/banner-v3.svg" width="100%" alt="Bhavesh Seervi developer profile banner"/>
 
-# Hi, I'm Bhavesh
+<br/>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Bhavesh+Seervi;CSBS+Student+%40+NMIT;Aspiring+ML+%26+Forward+Deployed+Engineer;Building+AI+that+solves+real+problems" alt="Animated introduction"/></a>
+<br/>
+<a href="https://github.com/bhzcode1?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
+<a href="https://github.com/bhzcode1?tab=followers"><img src="https://img.shields.io/github/followers/bhzcode1?style=for-the-badge&color=6366f1&label=FOLLOWERS" alt="GitHub followers"/></a>
+<a href="https://komarev.com/ghpvc/?username=bhzcode1"><img src="https://komarev.com/ghpvc/?username=bhzcode1&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/></a>
+</div>
 
-I'm a Computer Science and Business Systems student at NMIT. I build AI applications end to end: retrieval and agents, small fine-tuned models, and the APIs and interfaces around them. I'm working towards a role as a Forward Deployed Engineer.
+---
 
-I measure what I build and publish the weak results along with the good ones.
+## 👨‍💻 About Me
 
-[LinkedIn](https://www.linkedin.com/in/bhavesh-seervi-385618375/) · [LeetCode](https://leetcode.com/u/bhzcode1/) · [Email](mailto:bhaveshbarfa65@gmail.com)
+I'm a **Computer Science and Business Systems (CSBS) student at NMIT** exploring the intersection of **Data Science, Machine Learning, Generative AI, and Agentic AI**, aiming to become a **Forward Deployed Engineer**.
 
-## Featured projects
+- 🧠 I like understanding the *why* behind models—not just calling APIs.
+- 🛠️ I build practical projects that connect ML with usable software.
+- 🌱 Currently sharpening ML/DS, GenAI, backend engineering, and DSA.
+- 🎯 Long-term direction: research, open source, and impactful AI engineering.
 
-### [ResearchPilot](https://github.com/bhzcode1/researchpilot) · [live demo](https://web-production-c9ea902c.up.railway.app/)
+> **My approach:** Learn deeply → build honestly → measure results → improve continuously.
 
-A multi-agent research assistant that answers questions from your own sources. Every finding must quote its source, and the code checks that quote before showing it.
+## ⚡ Tech I Work With
 
-- **Results:** 0.97 groundedness and 0.93 answer correctness (LLM judge), 0.83 retrieval hit@5
-- **Still working on:** supervisor routing, at 0.67 against a target of 0.80
-- **Built with:** LangGraph, FastAPI, PostgreSQL with pgvector, Next.js
+<div align="center">
 
-### [Resolvly](https://github.com/bhzcode1/resolvly)
+**LANGUAGES**<br/>
+<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" alt="Python, C++, Java"/>
 
-A 0.5B-parameter model, fine-tuned with LoRA, that turns consumer finance complaints into validated JSON.
+**AI / DATA**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
+&nbsp; <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+&nbsp; <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+&nbsp; <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
+&nbsp; <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI"/>
+&nbsp; <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
 
-- **Results:** 100% schema-valid output, and issue accuracy up from 36.7% to 53.0% after I found and fixed a sampling bias in the training data
-- **Limits:** it assists a human reviewer and doesn't replace one. The [model card](https://github.com/bhzcode1/resolvly/blob/main/MODEL_CARD.md) lists its known weaknesses
-- **Built with:** Qwen2.5, LoRA, FastAPI, Docker
+**DEVELOPMENT & TOOLS**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,postgres,docker,git,github,vscode&theme=dark" alt="FastAPI, Next.js, PostgreSQL, Docker, Git, GitHub, VS Code"/>
 
-### [AuraNav](https://github.com/bhzcode1/auranav)
+</div>
 
-An offline sign reader for blind and low-vision users. It reads English and Hindi signs aloud, runs on a Raspberry Pi 5 and never saves camera frames.
+## 🚀 Selected Projects
 
-- **Built with:** RapidOCR, ONNX Runtime, Piper
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [SpendGuard AI](https://github.com/bhzcode1/SpendGuard-AI)
+### 🔎 Research Pilot
+Eval-driven multi-agent research assistant. Every claim is cited to a source chunk, and unanswerable questions are refused.
 
-Turns receipts and invoices into a searchable record of purchases, warranties and return deadlines, with Indian GST number validation.
+**Focus:** LangChain · LangGraph · LangSmith · Hybrid RAG · Agent Evals
 
-- **Built with:** FastAPI, PostgreSQL, Tesseract OCR, Flutter, Docker
+<a href="https://github.com/bhzcode1/researchpilot">↗ View repository</a>
 
-## More projects
+</td>
+<td width="50%" valign="top">
 
-**Machine learning**
+### 🧾 Complaint Extraction LLM
+A small fine-tuned LLM that turns free-text consumer complaints into structured JSON, distilled from a larger teacher model and monitored for drift.
 
-| Project | What it does |
-|---|---|
-| [Shelfcast](https://github.com/bhzcode1/shelfcast) | Forecasts daily sales for 1,115 stores with XGBoost (13.0% MAPE in time-series cross-validation) |
-| [SwipeGuard](https://github.com/bhzcode1/swipeguard) | Detects credit card fraud with a Random Forest, trained on simulated transactions |
-| [Premiwise](https://github.com/bhzcode1/premiwise) | Predicts insurance premium categories through a FastAPI service |
+**Focus:** LLM Fine-tuning · Distillation · Drift Monitoring
 
-**Automation**
+<a href="https://github.com/bhzcode1/resolvly">↗ View repository</a>
 
-| Project | What it does |
-|---|---|
-| [Shortsmith](https://github.com/bhzcode1/shortsmith) | Finds highlights in live streams and cuts them into captioned YouTube Shorts |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Hackathon prototypes**
+### 🎬 YouTube Shorts Automation
+Turns a topic into YouTube Shorts with an automated workflow: Claude picks the best live-stream moments, clips are cut to 9:16 with captions, reviewed by Claude, then uploaded on a daily schedule.
 
-| Project | What it does |
-|---|---|
-| [FireSight](https://github.com/bhzcode1/firesight) | Forest fire early warning with NASA satellite hotspots |
-| [DayFlow](https://github.com/bhzcode1/dayflow) | HR system for attendance, leave and payroll |
-| [VyapaarFlow](https://github.com/bhzcode1/VyapaarFlow) | Inventory and stock-sharing dashboard for small shops |
-| [SafeCity](https://github.com/bhzcode1/safecity) | Crime reporting interface |
+**Focus:** Agentic Automation · Claude · ffmpeg · Scheduling
 
-**Practice**
+<a href="https://github.com/bhzcode1/shortsmith">↗ View repository</a>
 
-| Project | What it does |
-|---|---|
-| [LeetCode solutions](https://github.com/bhzcode1/leetcode-solutions) | Data structures and algorithms in C++, grouped by topic |
+</td>
+<td width="50%" valign="top">
 
-## Tools I use
+### 📈 Retail Sales Forecasting
+Forecasts future retail sales to analyze trends and support data-driven inventory planning.
 
-- **Languages:** Python, TypeScript, C++, SQL
-- **AI and data:** LangChain, LangGraph, PyTorch, scikit-learn, XGBoost, pandas
-- **Backend and web:** FastAPI, PostgreSQL, Redis, Next.js
-- **Delivery:** Docker, GitHub Actions
+**Focus:** XGBoost · Time-Series Cross-Validation · Forecasting
+
+<a href="https://github.com/bhzcode1/shelfcast">↗ View repository</a>
+
+</td>
+</tr>
+</table>
+
+
+
+<p align="center"><a href="https://github.com/bhzcode1?tab=repositories"><b>More projects →</b></a></p>
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhzcode1&theme=tokyonight" alt="GitHub profile stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhzcode1&theme=tokyonight" alt="Most used languages"/>
+
+<br/>
+<img src="https://streak-stats.demolab.com?user=bhzcode1&hide_border=true&background=0B1020&ring=8B5CF6&fire=E879F9&currStreakLabel=A78BFA&sideLabels=DCE3F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=334155" alt="GitHub contribution streak"/>
+
+</div>
+
+## 🧭 On My Radar
+
+- [x] Build and publish ML projects
+- [x] Explore AI application development
+- [ ] Keep progressing through a structured DSA roadmap
+- [ ] Contribute consistently to open source
+- [ ] Grow into research-ready Data Science / ML engineering
+
+## 🤝 Find Me
+
+<div align="center">
+<a href="https://github.com/bhzcode1"><img src="https://img.shields.io/badge/GitHub-bhzcode1-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/bhavesh-seervi-385618375/"><img src="https://img.shields.io/badge/LinkedIn-Bhavesh_Seervi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
+<a href="https://leetcode.com/u/bhzcode1/"><img src="https://img.shields.io/badge/LeetCode-bhzcode1-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
+<a href="mailto:bhaveshbarfa65@gmail.com"><img src="https://img.shields.io/badge/Email-bhaveshbarfa65%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
+
+---
+
+<div align="center">
+  <i>Curiosity in. Projects out. Repeat.</i>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=90&section=footer" width="100%" alt="Purple wave footer"/>
+</div>
